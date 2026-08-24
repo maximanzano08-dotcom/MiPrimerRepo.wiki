@@ -1,6 +1,6 @@
-# Welcome to the MiPrimerRepo wiki!!!
+# Welcome to the wiki!!!
 
-aqui podrás encontrar todas las secciones para poder implementar tu proyectode manera rápida y simple.
+Aquí podrás encontrar todas las secciones para poder implementar tu proyectode manera rápida y simple.
 
 ## Índice de navegación
 
